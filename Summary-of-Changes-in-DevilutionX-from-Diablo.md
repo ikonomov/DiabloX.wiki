@@ -30,8 +30,8 @@
    * Shift-click to clear readied spell
    * Ctrl-click to drop items or move them between the stash and the inventory
    * press Alt to show items on ground with labels
-   * press L to show Chat History panel
    * RCtrl to toggle show items on ground with labels
+   * press L to show Chat History panel
    * preserve hotkeys and active spell across games
    * show monster type (off by default)
    * scroll wheel navigation
