@@ -33,8 +33,8 @@
    * RCtrl to toggle show items on ground with labels
    * press L to show Chat History panel
    * preserve hotkeys and active spell across games
-   * show monster type (off by default)
    * scroll wheel navigation
+   * show monster type (off by default)
    * monster health bar (off by default)
    * experience bar (off by default)
    * multi-language support
