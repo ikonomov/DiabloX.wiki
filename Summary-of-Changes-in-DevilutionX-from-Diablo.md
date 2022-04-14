@@ -54,6 +54,7 @@
    * access storage (stash) by talking to Gillian
    * stores can withdraw gold directly from stash 
    * disable friendly fire from arrows and spells (off by default)
+   * match unique monster's missiles color to their owner's
    * bug fixes
       * [2.1.4] fix player base block resetting to 0 after loading a save game
       * [4.1.3] prevent golems from fighting each other
