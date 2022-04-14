@@ -16,7 +16,6 @@
    * custom resolutions and display aspect ratios support
    * adjustable game speed in-game
    * hellfire support
-   * shareware support
    * allow for multiple heroes with the same name
    * allow for up to 99 heroes and saved games
 
