@@ -10,6 +10,7 @@
    * support for hardware cursor
    * full-featured gamepad support
    * extra key binding configuration options
+   * quick cast option
    * all movies can be skipped via ESC
    * toggle fullscreen with alt+enter (mouse grab can be configured in Settings)
    * custom resolutions and display aspect ratios support
