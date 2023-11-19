@@ -1,5 +1,3 @@
-# Affixes (DiabloX)
-
 ## Key
    * A Armor and Helms
    * S Shields
