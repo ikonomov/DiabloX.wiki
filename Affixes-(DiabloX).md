@@ -231,8 +231,8 @@
 
 | Suffix     | Value | Occurrence | qlvl |
 |------------|-------|------------|------|
-| pain *     | 4     | AS---J     | 4    |
-| tears *    | 1     | AS---J     | 2    |
+| pain *     | +4    | AS---J     | 4    |
+| tears *    | +1    | AS---J     | 2    |
 | health     | 1     | AS---J     | 2    |
 | protection | 2     | AS----     | 6    |
 | absorption | 3     | AS----     | 12   |
