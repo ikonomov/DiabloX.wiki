@@ -200,7 +200,7 @@
 | lord’s     | 30     | 95     | --WT--     | 19   |
 | knight’s   | 40     | 110    | --WT--     | 23   |
 | master’s   | 50     | 125    | --WT--     | 28   |
-| champion’s | 75     | 150    | --WT--     | 36   |
+| champion’s | 75     | 150    | --WT--     | 35   |
 | king’s     | 100    | 175    | --WT--     | 45   |
 
 ## + Damage Done
