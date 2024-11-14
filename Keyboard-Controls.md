@@ -8,4 +8,5 @@ Additional shortcuts and key combinations:
 * **Shift-click** equipment to equip from or unequip to the inventory or stash
 * **Shift-click** to spend all stat points
 * **Shift-click** to clear readied spell
+* **Shift-click** stash 10 page buttons change to 100 pages
 * **Ctrl-click** to drop items or move them between the stash and the inventory
